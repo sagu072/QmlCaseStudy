@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/blood.jpg</file>
+        <file>images/charts.png</file>
+        <file>images/disinfection.png</file>
+        <file>images/fluid.jpg</file>
+        <file>images/fluidBypass.png</file>
+        <file>images/functions.png</file>
+        <file>images/patient-4.png</file>
+        <file>images/records.png</file>
+        <file>images/sanitize.jpg</file>
+        <file>images/triangle.png</file>
+        <file>images/uf.png</file>
+    </qresource>
+</RCC>

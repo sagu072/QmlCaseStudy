@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Workshop">
+    <file alias="qmldir">C:/Users/user/Documents/Workshop/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Workshop/qmldir</file>
+  </qresource>
+</RCC>
+

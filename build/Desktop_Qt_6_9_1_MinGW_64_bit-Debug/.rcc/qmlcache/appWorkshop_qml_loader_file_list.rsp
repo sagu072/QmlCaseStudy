@@ -1,0 +1,14 @@
+--resource
+C:/Users/user/Documents/Workshop/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_Workshop.qrc
+--resource
+C:/Users/user/Documents/Workshop/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appWorkshop_raw_qml_0.qrc
+/qt/qml/Workshop/Main.qml
+/qt/qml/Workshop/Trapshape.qml
+/qt/qml/Workshop/TrapezoidBox.qml
+/qt/qml/Workshop/PressureBox.qml
+/qt/qml/Workshop/Bpm.qml
+/qt/qml/Workshop/Diascan.qml
+/qt/qml/Workshop/Qb.qml
+/qt/qml/Workshop/LeftIcons.qml
+/qt/qml/Workshop/Sanitize.qml
+/qt/qml/Workshop/Footer.qml

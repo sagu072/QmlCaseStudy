@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="/qt/qml/Workshop/">
+    <file alias="Main.qml">C:/Users/user/Documents/Workshop/Main.qml</file>
+    <file alias="Trapshape.qml">C:/Users/user/Documents/Workshop/Trapshape.qml</file>
+    <file alias="TrapezoidBox.qml">C:/Users/user/Documents/Workshop/TrapezoidBox.qml</file>
+    <file alias="PressureBox.qml">C:/Users/user/Documents/Workshop/PressureBox.qml</file>
+    <file alias="Bpm.qml">C:/Users/user/Documents/Workshop/Bpm.qml</file>
+    <file alias="Diascan.qml">C:/Users/user/Documents/Workshop/Diascan.qml</file>
+    <file alias="Qb.qml">C:/Users/user/Documents/Workshop/Qb.qml</file>
+    <file alias="LeftIcons.qml">C:/Users/user/Documents/Workshop/LeftIcons.qml</file>
+    <file alias="Sanitize.qml">C:/Users/user/Documents/Workshop/Sanitize.qml</file>
+    <file alias="Footer.qml">C:/Users/user/Documents/Workshop/Footer.qml</file>
+    <file alias="resources.qrc">C:/Users/user/Documents/Workshop/resources.qrc</file>
+  </qresource>
+</RCC>
+

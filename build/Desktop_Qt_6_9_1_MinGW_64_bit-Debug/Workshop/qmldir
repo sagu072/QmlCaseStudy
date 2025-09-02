@@ -1,0 +1,14 @@
+module Workshop
+typeinfo appWorkshop.qmltypes
+prefer :/qt/qml/Workshop/
+Main 1.0 Main.qml
+Trapshape 1.0 Trapshape.qml
+TrapezoidBox 1.0 TrapezoidBox.qml
+PressureBox 1.0 PressureBox.qml
+Bpm 1.0 Bpm.qml
+Diascan 1.0 Diascan.qml
+Qb 1.0 Qb.qml
+LeftIcons 1.0 LeftIcons.qml
+Sanitize 1.0 Sanitize.qml
+Footer 1.0 Footer.qml
+
